@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+transformers
+torch
+xgboost
+joblib
+pandas
+scikit-learn
